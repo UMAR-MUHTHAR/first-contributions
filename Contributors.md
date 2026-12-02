@@ -337,6 +337,7 @@ changing a few things...
 - [Juan](https://github.com/4sapp)
 - [Sohana Kasarla](https://github.com/Sohana-018)- Hi, I'm Sohana and this is my first open-source contribution
 - [Parth Vishwakarma](https://github.com/vishiparth)- Firt step towards freedom
+- [Umar Muhthar] (https://github.com/UMAR-MUHTHAR)- My first open-source contribution
 - [suzhen-zhu](https://github.com/susan-zhu) - My first open-source contribution
 - [Ananyak00](https://github.com/Ananyak00)  - My first open source contribution
 - [brubasree007](https://github.com/brubasree007) - Python enthusiast exploring open-source development and collaborative coding.
